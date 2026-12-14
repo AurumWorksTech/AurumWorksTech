@@ -1,4 +1,4 @@
-# Cameron Tapp · AurumWorksTech
+# Cameron · AurumWorksTech
 
 IT and security operations for K-12 schools. I build and publish practical tools I use day to day — Active Directory health checks, Meraki Wi-Fi diagnostics, DNS migration helpers and LANCache deployments — so other IT teams can pick them up without starting from scratch.
 
